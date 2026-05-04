@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: library-management-system
+
+  jpa:
+    open-in-view: false
+
+  thymeleaf:
+    check-template-location: false
+
+  mvc:
+    contentnegotiation:
+      favor-parameter: false
+      favor-path-extension: false
+      default-content-type: application/json
+
+management:
+  endpoints:
+    web:
+      base-path: /actuator
+
+  metrics:
+    tags:
+      application: ${spring.application.name}
+      environment: ${spring.profiles.active:default}
+
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: Library Management System
+    version: 1.0.0

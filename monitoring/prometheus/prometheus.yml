@@ -1,0 +1,86 @@
+# ========================================
+# PROMETHEUS CONFIGURATION
+# Конфигурация для сбора метрик из Spring Boot приложения
+# ========================================
+
+global:
+  # Интервал сбора метрик (каждые 15 секунд)
+  scrape_interval: 15s
+
+  # Интервал оценки правил алертинга
+  evaluation_interval: 15s
+
+  # Добавляем глобальные метки ко всем метрикам
+  external_labels:
+    monitor: 'library-monitoring'
+    environment: 'development'
+
+# ========================================
+# ПРАВИЛА АЛЕРТИНГА (опционально)
+# ========================================
+# alerting:
+#   alertmanagers:
+#     - static_configs:
+#         - targets:
+#           - alertmanager:9093
+
+# ========================================
+# ФАЙЛЫ С ПРАВИЛАМИ (опционально)
+# ========================================
+# rule_files:
+#   - "alert_rules.yml"
+
+# ========================================
+# SCRAPE CONFIGURATIONS
+# Настройка источников метрик
+# ========================================
+scrape_configs:
+  # Сам Prometheus (для мониторинга состояния)
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+        labels:
+          application: 'prometheus'
+
+  # ========================================
+  # SPRING BOOT APPLICATION
+  # Сбор метрик из нашего приложения
+  # ========================================
+  - job_name: 'library-management-system'
+    metrics_path: '/actuator/prometheus'
+    scrape_interval: 10s  # Сбор каждые 10 секунд для нашего приложения
+
+    static_configs:
+      # ВАЖНО: Если приложение запущено локально (не в Docker)
+      # используйте host.docker.internal вместо localhost
+      - targets: ['host.docker.internal:8080']
+        labels:
+          application: 'library-management-system'
+          environment: 'dev'
+
+      # Альтернатива для Linux (если host.docker.internal не работает):
+      # - targets: ['172.17.0.1:8080']
+
+      # Если приложение тоже в Docker:
+      # - targets: ['library-app:8080']
+
+    # Переименование меток для удобства
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: instance
+        regex: '([^:]+).*'
+        replacement: '${1}'
+
+  # ========================================
+  # ПРИМЕРЫ ДОПОЛНИТЕЛЬНЫХ ИСТОЧНИКОВ
+  # ========================================
+
+  # Пример: мониторинг базы данных PostgreSQL
+  # - job_name: 'postgres'
+  #   static_configs:
+  #     - targets: ['postgres-exporter:9187']
+
+  # Пример: мониторинг Docker контейнеров
+  # - job_name: 'docker'
+  #   static_configs:
+  #     - targets: ['cadvisor:8080']

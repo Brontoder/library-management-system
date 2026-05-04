@@ -1,0 +1,47 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/library-db
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 10
+      idle-timeout: 30000
+      max-lifetime: 1800000
+
+  security:
+    user:
+      name: actuator
+      password: strongpassword
+
+  jpa:
+    hibernate:
+      ddl-auto: update  # Не validate, потому что тебя схема не создана — приложение и должно падать
+    show-sql: false
+
+logging:
+  level:
+    root: WARN
+    com.library: INFO
+
+  file:
+    name: ./logs/prod.log
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+  endpoint:
+    health:
+      show-details: never
+
+  metrics:
+    tags:
+      application: library-system
+
+    export:
+      prometheus:
+        enabled: true

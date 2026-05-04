@@ -1,0 +1,1 @@
+{"@timestamp":"2026-04-23T00:21:00.0654919+05:00","@version":"1","message":"Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource actuator/env.]","logger_name":"org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver","thread_name":"http-nio-8080-exec-2","level":"WARN","level_value":30000}

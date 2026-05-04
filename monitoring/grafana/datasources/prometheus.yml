@@ -1,0 +1,59 @@
+# ========================================
+# GRAFANA DATASOURCE CONFIGURATION
+# Автоматическая настройка источника данных Prometheus
+# ========================================
+
+apiVersion: 1
+
+# Список источников данных
+datasources:
+  # Prometheus как основной источник метрик
+  - name: Prometheus
+    type: prometheus
+    access: proxy
+
+    # URL Prometheus внутри Docker сети
+    url: http://prometheus:9090
+
+    # Основной источник данных по умолчанию
+    isDefault: true
+
+    # Версия API
+    jsonData:
+      httpMethod: POST
+      # Включаем Exemplars для связи метрик с трейсами
+      exemplarTraceIdDestinations:
+        - name: trace_id
+          datasourceUid: tempo
+
+      # Таймаут запросов
+      timeInterval: "15s"
+
+    # Настройки безопасности (отключаем для локальной разработки)
+    editable: true
+
+    # Версия конфигурации
+    version: 1
+
+  # ========================================
+  # ДОПОЛНИТЕЛЬНЫЕ DATASOURCES (опционально)
+  # ========================================
+
+  # Пример: источник данных для логов (Loki)
+  # - name: Loki
+  #   type: loki
+  #   access: proxy
+  #   url: http://loki:3100
+  #   isDefault: false
+  #   editable: true
+  #   version: 1
+
+  # Пример: источник данных для трейсинга (Tempo)
+  # - name: Tempo
+  #   type: tempo
+  #   access: proxy
+  #   url: http://tempo:3200
+  #   isDefault: false
+  #   editable: true
+  #   version: 1
+  #   uid: tempo

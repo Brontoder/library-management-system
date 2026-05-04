@@ -1,0 +1,94 @@
+2026-04-25 10:45:03.539 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 125ms
+2026-04-25 11:01:34.126 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 115ms
+2026-04-25 11:06:51.447 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 127ms
+2026-04-25 11:14:04.080 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 131ms
+2026-04-25 11:20:11.418 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 153ms
+2026-04-25 11:29:24.153 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 113ms
+2026-04-25 11:30:32.207 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 11:30:32.208 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 11:30:32.208 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 12ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 11:38:08.274 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 134ms
+2026-04-25 11:42:25.023 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 11:42:25.023 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 11:42:25.023 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Error: Книга не найден(а) с id : '1'
+2026-04-25 11:50:00.921 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 121ms
+2026-04-25 11:50:09.698 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 11:50:09.699 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 11:50:09.699 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 12ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 11:56:16.420 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 114ms
+2026-04-25 11:56:27.560 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 11:56:27.560 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 11:56:27.561 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:02:15.990 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 123ms
+2026-04-25 12:02:20.832 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:02:20.833 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:02:20.833 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:07:44.087 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 119ms
+2026-04-25 12:07:55.139 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:07:55.139 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:07:55.139 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:07:55.149 | ERROR_SERVICE | Method: BookLoansService.recover(..) | Duration: 0ms | Error: Системная ошибка после нескольких попыток
+2026-04-25 12:09:11.991 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:09:11.991 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:09:11.991 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:09:11.993 | ERROR_SERVICE | Method: BookLoansService.recover(..) | Duration: 0ms | Error: Системная ошибка после нескольких попыток
+2026-04-25 12:10:46.048 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 118ms
+2026-04-25 12:10:56.197 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:10:56.198 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:10:56.198 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 12ms | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:10:56.212 | ERROR_SERVICE | Method: BookLoansService.recover(..) | Duration: 5ms | Error: Системная ошибка после нескольких попыток
+2026-04-25 12:11:01.196 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:11:01.196 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:11:01.196 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:11:01.198 | ERROR_SERVICE | Method: BookLoansService.recover(..) | Duration: 1ms | Error: Системная ошибка после нескольких попыток
+2026-04-25 12:11:19.760 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:11:19.760 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:11:19.760 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:11:19.770 | ERROR_SERVICE | Method: BookLoansService.recover(..) | Duration: 8ms | Error: Системная ошибка после нескольких попыток
+2026-04-25 12:11:23.613 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:11:23.613 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:11:23.614 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:11:23.616 | ERROR_SERVICE | Method: BookLoansService.recover(..) | Duration: 1ms | Error: Системная ошибка после нескольких попыток
+2026-04-25 12:14:08.350 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 115ms
+2026-04-25 12:14:11.405 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:14:11.405 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:14:11.405 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:14:11.434 | ERROR_SERVICE | Method: BookLoansService.recover(..) | Duration: 1ms | Error: Системная ошибка после нескольких попыток
+2026-04-25 12:17:10.215 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 105ms
+2026-04-25 12:17:14.540 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:17:14.540 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:17:14.541 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 12ms | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:17:21.554 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:17:21.554 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:17:21.554 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:21:24.276 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:21:24.276 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:21:24.276 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:25:21.407 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 128ms
+2026-04-25 12:25:25.479 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:25:25.480 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:25:25.480 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 11ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:27:29.833 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:27:29.833 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:27:29.833 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:29:26.071 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:29:26.071 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:29:26.071 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:30:34.432 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:30:34.432 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:30:34.432 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '9999'
+2026-04-25 12:30:37.528 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:30:37.528 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:30:37.528 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-25 12:30:48.120 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '2'
+2026-04-25 12:30:48.120 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '2'
+2026-04-25 12:30:48.120 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '2'
+2026-04-25 12:31:03.515 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '2'
+2026-04-25 12:31:03.515 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '2'
+2026-04-25 12:31:03.515 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '2'
+2026-04-25 12:31:13.073 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 3ms | Status: FAILED | Error: Выдача не найден(а) с id : '1'
+2026-04-25 12:31:13.073 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 3ms | Status: FAILED | Error: Выдача не найден(а) с id : '1'
+2026-04-25 12:31:13.073 | ERROR_SERVICE | Method: BookLoansService.returnBook(..) | Duration: 3ms | Error: Выдача не найден(а) с id : '1'
+2026-04-25 12:31:26.195 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 2ms | Status: FAILED | Error: Выдача не найден(а) с id : '99999'
+2026-04-25 12:31:26.195 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 2ms | Status: FAILED | Error: Выдача не найден(а) с id : '99999'
+2026-04-25 12:31:26.195 | ERROR_SERVICE | Method: BookLoansService.returnBook(..) | Duration: 2ms | Error: Выдача не найден(а) с id : '99999'

@@ -1,0 +1,113 @@
+2026-04-24 17:48:39.227 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 130ms
+2026-04-24 17:49:41.634 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 115ms
+2026-04-24 18:06:11.937 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 136ms
+2026-04-24 18:10:51.530 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 111ms
+2026-04-24 18:13:56.542 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 125ms
+2026-04-24 18:31:10.855 | PERFORMANCE [CRITICAL] | Operation: CREATE_BOOK | Method: BookService.createBook(..) | Duration: 8ms | Status: SUCCESS
+2026-04-24 18:31:10.855 | PERFORMANCE [CRITICAL] | Operation: CREATE_BOOK | Method: BookService.createBook(..) | Duration: 8ms | Status: SUCCESS
+2026-04-24 18:33:24.677 | PERFORMANCE [CRITICAL] | Operation: UPDATE_BOOK | Method: BookService.updateBook(..) | Duration: 3ms | Status: SUCCESS
+2026-04-24 18:33:24.677 | PERFORMANCE [CRITICAL] | Operation: UPDATE_BOOK | Method: BookService.updateBook(..) | Duration: 3ms | Status: SUCCESS
+2026-04-24 18:34:45.561 | PERFORMANCE [CRITICAL] | Operation: DELETE_BOOK | Method: BookService.deleteBook(..) | Duration: 7ms | Status: SUCCESS
+2026-04-24 18:34:45.561 | PERFORMANCE [CRITICAL] | Operation: DELETE_BOOK | Method: BookService.deleteBook(..) | Duration: 7ms | Status: SUCCESS
+2026-04-24 18:34:50.785 | PERFORMANCE  ERROR | Operation: GET_BOOK_BY_ID | Method: BookService.getBookById(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:34:50.786 | PERFORMANCE  ERROR | Operation: GET_BOOK_BY_ID | Method: BookService.getBookById(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:34:50.786 | ERROR_SERVICE | Method: BookService.getBookById(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:37:34.540 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 11ms | Status: SUCCESS
+2026-04-24 18:37:34.541 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 11ms | Status: SUCCESS
+2026-04-24 18:38:01.145 | PERFORMANCE [CRITICAL] | Operation: UPDATE_READER | Method: ReaderService.updateReader(..) | Duration: 7ms | Status: SUCCESS
+2026-04-24 18:38:01.145 | PERFORMANCE [CRITICAL] | Operation: UPDATE_READER | Method: ReaderService.updateReader(..) | Duration: 7ms | Status: SUCCESS
+2026-04-24 18:38:20.392 | PERFORMANCE [CRITICAL] | Operation: DELETE_READER | Method: ReaderService.deleteReader(..) | Duration: 24ms | Status: SUCCESS
+2026-04-24 18:38:20.392 | PERFORMANCE [CRITICAL] | Operation: DELETE_READER | Method: ReaderService.deleteReader(..) | Duration: 24ms | Status: SUCCESS
+2026-04-24 18:38:25.116 | PERFORMANCE  ERROR | Operation: GET_READER_BY_ID | Method: ReaderService.getReaderById(..) | Duration: 1ms | Status: FAILED | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:38:25.116 | PERFORMANCE  ERROR | Operation: GET_READER_BY_ID | Method: ReaderService.getReaderById(..) | Duration: 1ms | Status: FAILED | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:38:25.116 | ERROR_SERVICE | Method: ReaderService.getReaderById(..) | Duration: 1ms | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:38:46.110 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 7ms | Status: SUCCESS
+2026-04-24 18:38:46.110 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 7ms | Status: SUCCESS
+2026-04-24 18:39:18.312 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 2ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:39:18.312 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 2ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:39:18.313 | ERROR_SERVICE | Method: ReaderService.createReader(..) | Duration: 3ms | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:40:53.762 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 3ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '1'
+2026-04-24 18:40:53.762 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 3ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '1'
+2026-04-24 18:40:53.762 | ERROR_SERVICE | Method: BookLoansService.returnBook(..) | Duration: 3ms | Error: Запись о выдаче не найден(а) с id : '1'
+2026-04-24 18:42:56.531 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:42:56.531 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:42:56.531 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:43:42.997 | PERFORMANCE [CRITICAL] | Operation: CREATE_BOOK | Method: BookService.createBook(..) | Duration: 3ms | Status: SUCCESS
+2026-04-24 18:43:42.997 | PERFORMANCE [CRITICAL] | Operation: CREATE_BOOK | Method: BookService.createBook(..) | Duration: 3ms | Status: SUCCESS
+2026-04-24 18:43:47.501 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:43:47.501 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:43:47.501 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:43:55.207 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 3ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:43:55.207 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 3ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:43:55.207 | ERROR_SERVICE | Method: ReaderService.createReader(..) | Duration: 3ms | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:44:04.654 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 2ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:44:04.654 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 2ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:44:04.654 | ERROR_SERVICE | Method: ReaderService.createReader(..) | Duration: 2ms | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:44:31.303 | PERFORMANCE  ERROR | Operation: GET_READER_BY_ID | Method: ReaderService.getReaderById(..) | Duration: 1ms | Status: FAILED | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:44:31.303 | PERFORMANCE  ERROR | Operation: GET_READER_BY_ID | Method: ReaderService.getReaderById(..) | Duration: 1ms | Status: FAILED | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:44:31.304 | ERROR_SERVICE | Method: ReaderService.getReaderById(..) | Duration: 2ms | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:45:49.577 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:45:49.577 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:45:49.577 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:46:06.039 | PERFORMANCE  ERROR | Operation: GET_READER_HISTORY | Method: BookLoansService.getReaderHistory(..) | Duration: 2ms | Status: FAILED | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:46:06.039 | PERFORMANCE  ERROR | Operation: GET_READER_HISTORY | Method: BookLoansService.getReaderHistory(..) | Duration: 2ms | Status: FAILED | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:46:06.039 | ERROR_SERVICE | Method: BookLoansService.getReaderHistory(..) | Duration: 2ms | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:46:23.152 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 2ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '1'
+2026-04-24 18:46:23.152 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 2ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '1'
+2026-04-24 18:46:23.152 | ERROR_SERVICE | Method: BookLoansService.returnBook(..) | Duration: 2ms | Error: Запись о выдаче не найден(а) с id : '1'
+2026-04-24 18:46:28.361 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 1ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 18:46:28.362 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 1ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 18:46:28.362 | ERROR_SERVICE | Method: BookLoansService.returnBook(..) | Duration: 2ms | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 18:46:38.745 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:46:38.745 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:46:38.745 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 1ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:50:21.862 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:50:21.862 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:50:21.862 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:57:54.626 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 127ms
+2026-04-24 18:58:10.748 | PERFORMANCE  ERROR | Operation: GET_BOOK_BY_ID | Method: BookService.getBookById(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:58:10.749 | PERFORMANCE  ERROR | Operation: GET_BOOK_BY_ID | Method: BookService.getBookById(..) | Duration: 10ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:58:10.749 | ERROR_SERVICE | Method: BookService.getBookById(..) | Duration: 13ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:58:16.259 | PERFORMANCE  ERROR | Operation: GET_READER_BY_ID | Method: ReaderService.getReaderById(..) | Duration: 2ms | Status: FAILED | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:58:16.259 | PERFORMANCE  ERROR | Operation: GET_READER_BY_ID | Method: ReaderService.getReaderById(..) | Duration: 2ms | Status: FAILED | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:58:16.259 | ERROR_SERVICE | Method: ReaderService.getReaderById(..) | Duration: 2ms | Error: Читатель не найден(а) с id : '1'
+2026-04-24 18:58:59.892 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 11ms | Status: SUCCESS
+2026-04-24 18:58:59.892 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 11ms | Status: SUCCESS
+2026-04-24 18:59:10.586 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 3ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:59:10.586 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 3ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:59:10.586 | ERROR_SERVICE | Method: ReaderService.createReader(..) | Duration: 3ms | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:59:16.993 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 3ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:59:16.993 | PERFORMANCE [CRITICAL] ERROR | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 3ms | Status: FAILED | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:59:16.993 | ERROR_SERVICE | Method: ReaderService.createReader(..) | Duration: 3ms | Error: Читатель с email 'ivan@example.com' уже существует.
+2026-04-24 18:59:38.747 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 6ms | Status: SUCCESS
+2026-04-24 18:59:38.747 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 6ms | Status: SUCCESS
+2026-04-24 18:59:49.247 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:59:49.247 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:59:49.247 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 18:59:59.019 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 4ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 18:59:59.019 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 4ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 18:59:59.019 | ERROR_SERVICE | Method: BookLoansService.returnBook(..) | Duration: 4ms | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 19:00:54.920 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 19:00:54.920 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 19:00:54.920 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 2ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 19:07:48.529 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 153ms
+2026-04-24 19:08:14.024 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 22ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 19:08:14.025 | PERFORMANCE [CRITICAL] ERROR | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 22ms | Status: FAILED | Error: Книга не найден(а) с id : '1'
+2026-04-24 19:08:14.025 | ERROR_SERVICE | Method: BookLoansService.borrowBook(..) | Duration: 24ms | Error: Книга не найден(а) с id : '1'
+2026-04-24 19:08:26.153 | PERFORMANCE [CRITICAL] | Operation: CREATE_BOOK | Method: BookService.createBook(..) | Duration: 6ms | Status: SUCCESS
+2026-04-24 19:08:26.153 | PERFORMANCE [CRITICAL] | Operation: CREATE_BOOK | Method: BookService.createBook(..) | Duration: 6ms | Status: SUCCESS
+2026-04-24 19:08:32.791 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 11ms | Status: SUCCESS
+2026-04-24 19:08:32.791 | PERFORMANCE [CRITICAL] | Operation: CREATE_READER | Method: ReaderService.createReader(..) | Duration: 11ms | Status: SUCCESS
+2026-04-24 19:08:44.119 | PERFORMANCE [CRITICAL] | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: SUCCESS
+2026-04-24 19:08:44.119 | PERFORMANCE [CRITICAL] | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 10ms | Status: SUCCESS
+2026-04-24 19:08:51.615 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 3ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 19:08:51.615 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 3ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 19:08:51.615 | ERROR_SERVICE | Method: BookLoansService.returnBook(..) | Duration: 3ms | Error: Запись о выдаче не найден(а) с id : '2'
+2026-04-24 19:08:59.767 | PERFORMANCE [CRITICAL] | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 8ms | Status: SUCCESS
+2026-04-24 19:08:59.767 | PERFORMANCE [CRITICAL] | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 8ms | Status: SUCCESS
+2026-04-24 19:09:21.713 | PERFORMANCE [CRITICAL] | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 6ms | Status: SUCCESS
+2026-04-24 19:09:21.713 | PERFORMANCE [CRITICAL] | Operation: BORROW_BOOK | Method: BookLoansService.borrowBook(..) | Duration: 6ms | Status: SUCCESS
+2026-04-24 23:52:21.982 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 124ms
+2026-04-24 23:54:18.805 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 10ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '1'
+2026-04-24 23:54:18.805 | PERFORMANCE [CRITICAL] ERROR | Operation: RETURN_BOOK | Method: BookLoansService.returnBook(..) | Duration: 10ms | Status: FAILED | Error: Запись о выдаче не найден(а) с id : '1'
+2026-04-24 23:54:18.805 | ERROR_SERVICE | Method: BookLoansService.returnBook(..) | Duration: 11ms | Error: Запись о выдаче не найден(а) с id : '1'

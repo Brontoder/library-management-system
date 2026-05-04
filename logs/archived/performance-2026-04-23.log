@@ -1,0 +1,2 @@
+2026-04-23 00:05:43.731 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 134ms
+2026-04-23 00:07:08.985 | SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 106ms

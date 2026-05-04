@@ -1,0 +1,465 @@
+2026-04-20 23:46:12.856 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 23:46:12.943 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - Starting LibraryManagementSystemApplication using Java 21.0.2 with PID 2772 (C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes started by Vozov in C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system)
+2026-04-20 23:46:12.943 [restartedMain] DEBUG c.l.l.LibraryManagementSystemApplication - Running with Spring Boot v3.2.2, Spring v6.1.3
+2026-04-20 23:46:12.945 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - The following 1 profile is active: "dev"
+2026-04-20 23:46:13.047 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-20 23:46:13.048 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-20 23:46:14.533 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 23:46:14.577 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - Starting LibraryManagementSystemApplication using Java 21.0.2 with PID 17180 (C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes started by Vozov in C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system)
+2026-04-20 23:46:14.578 [restartedMain] DEBUG c.l.l.LibraryManagementSystemApplication - Running with Spring Boot v3.2.2, Spring v6.1.3
+2026-04-20 23:46:14.579 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - The following 1 profile is active: "dev"
+2026-04-20 23:46:14.642 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-20 23:46:14.642 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-20 23:46:15.296 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-20 23:46:15.423 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 114 ms. Found 3 JPA repository interfaces.
+2026-04-20 23:46:16.400 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-20 23:46:16.515 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 104 ms. Found 3 JPA repository interfaces.
+2026-04-20 23:46:17.821 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-20 23:46:17.853 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-20 23:46:17.859 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-20 23:46:17.860 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-04-20 23:46:17.994 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-20 23:46:17.994 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4945 ms
+2026-04-20 23:46:18.754 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-20 23:46:19.465 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-20 23:46:19.508 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-20 23:46:19.513 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-20 23:46:19.514 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-04-20 23:46:19.572 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:librarydb user=SA
+2026-04-20 23:46:19.579 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-20 23:46:19.601 [restartedMain] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:librarydb'
+2026-04-20 23:46:19.668 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-20 23:46:19.670 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 5026 ms
+2026-04-20 23:46:20.291 [restartedMain] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-04-20 23:46:20.631 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-20 23:46:20.817 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-20 23:46:21.196 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-04-20 23:46:21.214 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:librarydb user=SA
+2026-04-20 23:46:21.235 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-20 23:46:21.264 [restartedMain] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:librarydb'
+2026-04-20 23:46:21.367 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-20 23:46:21.668 [restartedMain] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-04-20 23:46:21.936 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-20 23:46:21.952 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-20 23:46:22.040 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-20 23:46:22.053 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-04-20 23:46:22.122 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-20 23:46:22.447 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-20 23:46:22.497 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-20 23:46:23.275 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-20 23:46:23.331 [restartedMain] DEBUG org.hibernate.SQL - create table books (id bigint generated by default as identity, author varchar(255) not null, available_copies integer, isbn varchar(255) not null, publication_year integer, title varchar(255) not null, total_copies integer, primary key (id))
+2026-04-20 23:46:23.340 [restartedMain] DEBUG org.hibernate.SQL - create table borrowing_records (id bigint generated by default as identity, borrow_date date not null, due_date date not null, return_date date, book_id bigint not null, reader_id bigint not null, primary key (id))
+2026-04-20 23:46:23.342 [restartedMain] DEBUG org.hibernate.SQL - create table readers (id bigint generated by default as identity, email varchar(255) not null, first_name varchar(50) not null, last_name varchar(50) not null, phone_number varchar(255) not null, registration_date timestamp(6) not null, primary key (id))
+2026-04-20 23:46:23.343 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_title on books (title)
+2026-04-20 23:46:23.344 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_author on books (author)
+2026-04-20 23:46:23.345 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_publication_year on books (publication_year)
+2026-04-20 23:46:23.345 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books drop constraint if exists UK_kibbepcitr0a3cpk3rfr7nihn
+2026-04-20 23:46:23.346 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books add constraint UK_kibbepcitr0a3cpk3rfr7nihn unique (isbn)
+2026-04-20 23:46:23.347 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_reader_id on borrowing_records (reader_id)
+2026-04-20 23:46:23.348 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_overdue on borrowing_records (return_date, due_date)
+2026-04-20 23:46:23.349 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_h543ffq4s3ghea52buco25taq
+2026-04-20 23:46:23.349 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_h543ffq4s3ghea52buco25taq unique (email)
+2026-04-20 23:46:23.350 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_o4kyvia81qyfctwmdxnl99w38
+2026-04-20 23:46:23.350 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_o4kyvia81qyfctwmdxnl99w38 unique (phone_number)
+2026-04-20 23:46:23.351 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKp5f9b52rf7qe3cshg9i3bta9a foreign key (book_id) references books
+2026-04-20 23:46:23.356 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKeooe7me1x5rxxo214eb6vnclk foreign key (reader_id) references readers
+2026-04-20 23:46:23.359 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:46:23.567 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'externalDependenciesHealthIndicator' defined in file [C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes\com\library\library_management_system\actuator\health\ExternalDependenciesHealthIndicator.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'org.springframework.web.client.RestTemplate' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-04-20 23:46:23.568 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:46:23.579 [restartedMain] WARN  o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: База данных уже закрыта (чтобы отключить автоматическое закрытие базы данных при останове JVM, добавьте ";DB_CLOSE_ON_EXIT=FALSE" в URL)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2026-04-20 23:46:23.580 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-20 23:46:23.584 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-20 23:46:23.586 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-04-20 23:46:23.615 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-20 23:46:23.658 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.library.library_management_system.actuator.health.ExternalDependenciesHealthIndicator required a bean of type 'org.springframework.web.client.RestTemplate' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.web.client.RestTemplate' in your configuration.
+
+2026-04-20 23:46:23.663 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-20 23:46:23.713 [restartedMain] DEBUG org.hibernate.SQL - create table books (id bigint generated by default as identity, author varchar(255) not null, available_copies integer, isbn varchar(255) not null, publication_year integer, title varchar(255) not null, total_copies integer, primary key (id))
+2026-04-20 23:46:23.721 [restartedMain] DEBUG org.hibernate.SQL - create table borrowing_records (id bigint generated by default as identity, borrow_date date not null, due_date date not null, return_date date, book_id bigint not null, reader_id bigint not null, primary key (id))
+2026-04-20 23:46:23.723 [restartedMain] DEBUG org.hibernate.SQL - create table readers (id bigint generated by default as identity, email varchar(255) not null, first_name varchar(50) not null, last_name varchar(50) not null, phone_number varchar(255) not null, registration_date timestamp(6) not null, primary key (id))
+2026-04-20 23:46:23.724 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_title on books (title)
+2026-04-20 23:46:23.726 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_author on books (author)
+2026-04-20 23:46:23.726 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_publication_year on books (publication_year)
+2026-04-20 23:46:23.727 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books drop constraint if exists UK_kibbepcitr0a3cpk3rfr7nihn
+2026-04-20 23:46:23.728 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books add constraint UK_kibbepcitr0a3cpk3rfr7nihn unique (isbn)
+2026-04-20 23:46:23.729 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_reader_id on borrowing_records (reader_id)
+2026-04-20 23:46:23.729 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_overdue on borrowing_records (return_date, due_date)
+2026-04-20 23:46:23.730 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_h543ffq4s3ghea52buco25taq
+2026-04-20 23:46:23.730 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_h543ffq4s3ghea52buco25taq unique (email)
+2026-04-20 23:46:23.730 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_o4kyvia81qyfctwmdxnl99w38
+2026-04-20 23:46:23.730 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_o4kyvia81qyfctwmdxnl99w38 unique (phone_number)
+2026-04-20 23:46:23.731 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKp5f9b52rf7qe3cshg9i3bta9a foreign key (book_id) references books
+2026-04-20 23:46:23.736 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKeooe7me1x5rxxo214eb6vnclk foreign key (reader_id) references readers
+2026-04-20 23:46:23.739 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:46:23.924 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'externalDependenciesHealthIndicator' defined in file [C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes\com\library\library_management_system\actuator\health\ExternalDependenciesHealthIndicator.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'org.springframework.web.client.RestTemplate' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-04-20 23:46:23.925 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:46:23.936 [restartedMain] WARN  o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: База данных уже закрыта (чтобы отключить автоматическое закрытие базы данных при останове JVM, добавьте ";DB_CLOSE_ON_EXIT=FALSE" в URL)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2026-04-20 23:46:23.937 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-20 23:46:23.941 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-20 23:46:23.944 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-04-20 23:46:23.976 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-20 23:46:24.028 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.library.library_management_system.actuator.health.ExternalDependenciesHealthIndicator required a bean of type 'org.springframework.web.client.RestTemplate' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.web.client.RestTemplate' in your configuration.
+
+2026-04-20 23:52:28.839 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 23:52:28.880 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - Starting LibraryManagementSystemApplication using Java 21.0.2 with PID 8460 (C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes started by Vozov in C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system)
+2026-04-20 23:52:28.880 [restartedMain] DEBUG c.l.l.LibraryManagementSystemApplication - Running with Spring Boot v3.2.2, Spring v6.1.3
+2026-04-20 23:52:28.881 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - The following 1 profile is active: "dev"
+2026-04-20 23:52:28.939 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-20 23:52:28.940 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-20 23:52:30.216 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-20 23:52:30.290 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 66 ms. Found 3 JPA repository interfaces.
+2026-04-20 23:52:31.757 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-20 23:52:31.774 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-20 23:52:31.778 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-20 23:52:31.779 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-04-20 23:52:31.864 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-20 23:52:31.865 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2924 ms
+2026-04-20 23:52:32.285 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-20 23:52:32.517 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:librarydb user=SA
+2026-04-20 23:52:32.519 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-20 23:52:32.537 [restartedMain] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:librarydb'
+2026-04-20 23:52:32.789 [restartedMain] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-04-20 23:52:33.005 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-20 23:52:33.105 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-04-20 23:52:33.163 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-20 23:52:33.430 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-20 23:52:33.476 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-20 23:52:34.363 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-20 23:52:34.406 [restartedMain] DEBUG org.hibernate.SQL - create table books (id bigint generated by default as identity, author varchar(255) not null, available_copies integer, isbn varchar(255) not null, publication_year integer, title varchar(255) not null, total_copies integer, primary key (id))
+2026-04-20 23:52:34.415 [restartedMain] DEBUG org.hibernate.SQL - create table borrowing_records (id bigint generated by default as identity, borrow_date date not null, due_date date not null, return_date date, book_id bigint not null, reader_id bigint not null, primary key (id))
+2026-04-20 23:52:34.416 [restartedMain] DEBUG org.hibernate.SQL - create table readers (id bigint generated by default as identity, email varchar(255) not null, first_name varchar(50) not null, last_name varchar(50) not null, phone_number varchar(255) not null, registration_date timestamp(6) not null, primary key (id))
+2026-04-20 23:52:34.418 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_title on books (title)
+2026-04-20 23:52:34.419 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_author on books (author)
+2026-04-20 23:52:34.419 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_publication_year on books (publication_year)
+2026-04-20 23:52:34.420 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books drop constraint if exists UK_kibbepcitr0a3cpk3rfr7nihn
+2026-04-20 23:52:34.421 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books add constraint UK_kibbepcitr0a3cpk3rfr7nihn unique (isbn)
+2026-04-20 23:52:34.422 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_reader_id on borrowing_records (reader_id)
+2026-04-20 23:52:34.423 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_overdue on borrowing_records (return_date, due_date)
+2026-04-20 23:52:34.423 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_h543ffq4s3ghea52buco25taq
+2026-04-20 23:52:34.423 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_h543ffq4s3ghea52buco25taq unique (email)
+2026-04-20 23:52:34.424 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_o4kyvia81qyfctwmdxnl99w38
+2026-04-20 23:52:34.424 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_o4kyvia81qyfctwmdxnl99w38 unique (phone_number)
+2026-04-20 23:52:34.424 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKp5f9b52rf7qe3cshg9i3bta9a foreign key (book_id) references books
+2026-04-20 23:52:34.429 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKeooe7me1x5rxxo214eb6vnclk foreign key (reader_id) references readers
+2026-04-20 23:52:34.431 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:52:34.594 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'externalDependenciesHealthIndicator' defined in file [C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes\com\library\library_management_system\actuator\health\ExternalDependenciesHealthIndicator.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'org.springframework.web.client.RestTemplate' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-04-20 23:52:34.595 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:52:34.609 [restartedMain] WARN  o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: База данных уже закрыта (чтобы отключить автоматическое закрытие базы данных при останове JVM, добавьте ";DB_CLOSE_ON_EXIT=FALSE" в URL)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2026-04-20 23:52:34.610 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-20 23:52:34.613 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-20 23:52:34.617 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-04-20 23:52:34.642 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-20 23:52:34.694 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.library.library_management_system.actuator.health.ExternalDependenciesHealthIndicator required a bean of type 'org.springframework.web.client.RestTemplate' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.web.client.RestTemplate' in your configuration.
+
+2026-04-20 23:52:45.026 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 23:52:45.064 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - Starting LibraryManagementSystemApplication using Java 21.0.2 with PID 11116 (C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes started by Vozov in C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system)
+2026-04-20 23:52:45.064 [restartedMain] DEBUG c.l.l.LibraryManagementSystemApplication - Running with Spring Boot v3.2.2, Spring v6.1.3
+2026-04-20 23:52:45.064 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - The following 1 profile is active: "dev"
+2026-04-20 23:52:45.117 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-20 23:52:45.117 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-20 23:52:46.327 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-20 23:52:46.400 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 65 ms. Found 3 JPA repository interfaces.
+2026-04-20 23:52:47.821 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-20 23:52:47.837 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-20 23:52:47.840 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-20 23:52:47.840 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-04-20 23:52:47.928 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-20 23:52:47.929 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2810 ms
+2026-04-20 23:52:48.373 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-20 23:52:48.613 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:librarydb user=SA
+2026-04-20 23:52:48.616 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-20 23:52:48.629 [restartedMain] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:librarydb'
+2026-04-20 23:52:48.917 [restartedMain] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-04-20 23:52:49.130 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-20 23:52:49.249 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-04-20 23:52:49.309 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-20 23:52:49.552 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-20 23:52:49.598 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-20 23:52:50.506 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-20 23:52:50.555 [restartedMain] DEBUG org.hibernate.SQL - create table books (id bigint generated by default as identity, author varchar(255) not null, available_copies integer, isbn varchar(255) not null, publication_year integer, title varchar(255) not null, total_copies integer, primary key (id))
+2026-04-20 23:52:50.564 [restartedMain] DEBUG org.hibernate.SQL - create table borrowing_records (id bigint generated by default as identity, borrow_date date not null, due_date date not null, return_date date, book_id bigint not null, reader_id bigint not null, primary key (id))
+2026-04-20 23:52:50.566 [restartedMain] DEBUG org.hibernate.SQL - create table readers (id bigint generated by default as identity, email varchar(255) not null, first_name varchar(50) not null, last_name varchar(50) not null, phone_number varchar(255) not null, registration_date timestamp(6) not null, primary key (id))
+2026-04-20 23:52:50.567 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_title on books (title)
+2026-04-20 23:52:50.568 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_author on books (author)
+2026-04-20 23:52:50.569 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_publication_year on books (publication_year)
+2026-04-20 23:52:50.570 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books drop constraint if exists UK_kibbepcitr0a3cpk3rfr7nihn
+2026-04-20 23:52:50.570 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books add constraint UK_kibbepcitr0a3cpk3rfr7nihn unique (isbn)
+2026-04-20 23:52:50.571 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_reader_id on borrowing_records (reader_id)
+2026-04-20 23:52:50.571 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_overdue on borrowing_records (return_date, due_date)
+2026-04-20 23:52:50.572 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_h543ffq4s3ghea52buco25taq
+2026-04-20 23:52:50.572 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_h543ffq4s3ghea52buco25taq unique (email)
+2026-04-20 23:52:50.573 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_o4kyvia81qyfctwmdxnl99w38
+2026-04-20 23:52:50.573 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_o4kyvia81qyfctwmdxnl99w38 unique (phone_number)
+2026-04-20 23:52:50.573 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKp5f9b52rf7qe3cshg9i3bta9a foreign key (book_id) references books
+2026-04-20 23:52:50.578 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKeooe7me1x5rxxo214eb6vnclk foreign key (reader_id) references readers
+2026-04-20 23:52:50.581 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:52:50.731 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'externalDependenciesHealthIndicator' defined in file [C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes\com\library\library_management_system\actuator\health\ExternalDependenciesHealthIndicator.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'org.springframework.web.client.RestTemplate' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-04-20 23:52:50.732 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:52:50.745 [restartedMain] WARN  o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: База данных уже закрыта (чтобы отключить автоматическое закрытие базы данных при останове JVM, добавьте ";DB_CLOSE_ON_EXIT=FALSE" в URL)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2026-04-20 23:52:50.746 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-20 23:52:50.749 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-20 23:52:50.753 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-04-20 23:52:50.782 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-20 23:52:50.828 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.library.library_management_system.actuator.health.ExternalDependenciesHealthIndicator required a bean of type 'org.springframework.web.client.RestTemplate' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.web.client.RestTemplate' in your configuration.
+
+2026-04-20 23:54:00.642 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 23:54:00.678 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - Starting LibraryManagementSystemApplication using Java 21.0.2 with PID 14416 (C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes started by Vozov in C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system)
+2026-04-20 23:54:00.679 [restartedMain] DEBUG c.l.l.LibraryManagementSystemApplication - Running with Spring Boot v3.2.2, Spring v6.1.3
+2026-04-20 23:54:00.679 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - The following 1 profile is active: "dev"
+2026-04-20 23:54:00.731 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-20 23:54:00.731 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-20 23:54:01.944 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-20 23:54:02.016 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 64 ms. Found 3 JPA repository interfaces.
+2026-04-20 23:54:03.442 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-20 23:54:03.458 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-20 23:54:03.461 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-20 23:54:03.462 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-04-20 23:54:03.547 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-20 23:54:03.547 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2815 ms
+2026-04-20 23:54:03.956 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-20 23:54:04.199 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:librarydb user=SA
+2026-04-20 23:54:04.201 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-20 23:54:04.216 [restartedMain] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:librarydb'
+2026-04-20 23:54:04.464 [restartedMain] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-04-20 23:54:04.650 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-20 23:54:04.761 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-04-20 23:54:04.808 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-20 23:54:05.077 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-20 23:54:05.121 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-20 23:54:06.034 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-20 23:54:06.078 [restartedMain] DEBUG org.hibernate.SQL - create table books (id bigint generated by default as identity, author varchar(255) not null, available_copies integer, isbn varchar(255) not null, publication_year integer, title varchar(255) not null, total_copies integer, primary key (id))
+2026-04-20 23:54:06.091 [restartedMain] DEBUG org.hibernate.SQL - create table borrowing_records (id bigint generated by default as identity, borrow_date date not null, due_date date not null, return_date date, book_id bigint not null, reader_id bigint not null, primary key (id))
+2026-04-20 23:54:06.094 [restartedMain] DEBUG org.hibernate.SQL - create table readers (id bigint generated by default as identity, email varchar(255) not null, first_name varchar(50) not null, last_name varchar(50) not null, phone_number varchar(255) not null, registration_date timestamp(6) not null, primary key (id))
+2026-04-20 23:54:06.095 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_title on books (title)
+2026-04-20 23:54:06.097 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_author on books (author)
+2026-04-20 23:54:06.097 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_publication_year on books (publication_year)
+2026-04-20 23:54:06.098 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books drop constraint if exists UK_kibbepcitr0a3cpk3rfr7nihn
+2026-04-20 23:54:06.099 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books add constraint UK_kibbepcitr0a3cpk3rfr7nihn unique (isbn)
+2026-04-20 23:54:06.100 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_reader_id on borrowing_records (reader_id)
+2026-04-20 23:54:06.100 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_overdue on borrowing_records (return_date, due_date)
+2026-04-20 23:54:06.101 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_h543ffq4s3ghea52buco25taq
+2026-04-20 23:54:06.101 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_h543ffq4s3ghea52buco25taq unique (email)
+2026-04-20 23:54:06.101 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_o4kyvia81qyfctwmdxnl99w38
+2026-04-20 23:54:06.102 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_o4kyvia81qyfctwmdxnl99w38 unique (phone_number)
+2026-04-20 23:54:06.102 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKp5f9b52rf7qe3cshg9i3bta9a foreign key (book_id) references books
+2026-04-20 23:54:06.107 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKeooe7me1x5rxxo214eb6vnclk foreign key (reader_id) references readers
+2026-04-20 23:54:06.110 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:54:06.268 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'externalDependenciesHealthIndicator' defined in file [C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes\com\library\library_management_system\actuator\health\ExternalDependenciesHealthIndicator.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'org.springframework.web.client.RestTemplate' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-04-20 23:54:06.269 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:54:06.282 [restartedMain] WARN  o.s.b.f.s.DisposableBeanAdapter - Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: База данных уже закрыта (чтобы отключить автоматическое закрытие базы данных при останове JVM, добавьте ";DB_CLOSE_ON_EXIT=FALSE" в URL)
+Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2026-04-20 23:54:06.283 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-20 23:54:06.286 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-20 23:54:06.289 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-04-20 23:54:06.317 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-20 23:54:06.368 [restartedMain] ERROR o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.library.library_management_system.actuator.health.ExternalDependenciesHealthIndicator required a bean of type 'org.springframework.web.client.RestTemplate' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.web.client.RestTemplate' in your configuration.
+
+2026-04-20 23:55:54.653 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 23:55:54.689 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - Starting LibraryManagementSystemApplication using Java 21.0.2 with PID 6460 (C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system\target\classes started by Vozov in C:\Users\Vozov\IdeaProjects\library-management-system\library-management-system)
+2026-04-20 23:55:54.690 [restartedMain] DEBUG c.l.l.LibraryManagementSystemApplication - Running with Spring Boot v3.2.2, Spring v6.1.3
+2026-04-20 23:55:54.690 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - The following 1 profile is active: "dev"
+2026-04-20 23:55:54.744 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-20 23:55:54.744 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-20 23:55:55.958 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-20 23:55:56.031 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 66 ms. Found 3 JPA repository interfaces.
+2026-04-20 23:55:57.479 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-20 23:55:57.495 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-20 23:55:57.499 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-20 23:55:57.500 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-04-20 23:55:57.589 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-04-20 23:55:57.589 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2844 ms
+2026-04-20 23:55:58.031 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-20 23:55:58.278 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:librarydb user=SA
+2026-04-20 23:55:58.280 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-20 23:55:58.293 [restartedMain] INFO  o.s.b.a.h.H2ConsoleAutoConfiguration - H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:librarydb'
+2026-04-20 23:55:58.529 [restartedMain] DEBUG o.s.w.f.ServerHttpObservationFilter - Filter 'webMvcObservationFilter' configured for use
+2026-04-20 23:55:58.744 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-20 23:55:58.851 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-04-20 23:55:58.905 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-04-20 23:55:59.149 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-20 23:55:59.193 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-20 23:56:00.073 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-20 23:56:00.116 [restartedMain] DEBUG org.hibernate.SQL - create table books (id bigint generated by default as identity, author varchar(255) not null, available_copies integer, isbn varchar(255) not null, publication_year integer, title varchar(255) not null, total_copies integer, primary key (id))
+2026-04-20 23:56:00.126 [restartedMain] DEBUG org.hibernate.SQL - create table borrowing_records (id bigint generated by default as identity, borrow_date date not null, due_date date not null, return_date date, book_id bigint not null, reader_id bigint not null, primary key (id))
+2026-04-20 23:56:00.127 [restartedMain] DEBUG org.hibernate.SQL - create table readers (id bigint generated by default as identity, email varchar(255) not null, first_name varchar(50) not null, last_name varchar(50) not null, phone_number varchar(255) not null, registration_date timestamp(6) not null, primary key (id))
+2026-04-20 23:56:00.128 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_title on books (title)
+2026-04-20 23:56:00.130 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_author on books (author)
+2026-04-20 23:56:00.130 [restartedMain] DEBUG org.hibernate.SQL - create index idx_book_publication_year on books (publication_year)
+2026-04-20 23:56:00.131 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books drop constraint if exists UK_kibbepcitr0a3cpk3rfr7nihn
+2026-04-20 23:56:00.132 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists books add constraint UK_kibbepcitr0a3cpk3rfr7nihn unique (isbn)
+2026-04-20 23:56:00.133 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_reader_id on borrowing_records (reader_id)
+2026-04-20 23:56:00.133 [restartedMain] DEBUG org.hibernate.SQL - create index idx_borrowing_record_overdue on borrowing_records (return_date, due_date)
+2026-04-20 23:56:00.134 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_h543ffq4s3ghea52buco25taq
+2026-04-20 23:56:00.134 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_h543ffq4s3ghea52buco25taq unique (email)
+2026-04-20 23:56:00.134 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers drop constraint if exists UK_o4kyvia81qyfctwmdxnl99w38
+2026-04-20 23:56:00.135 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists readers add constraint UK_o4kyvia81qyfctwmdxnl99w38 unique (phone_number)
+2026-04-20 23:56:00.135 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKp5f9b52rf7qe3cshg9i3bta9a foreign key (book_id) references books
+2026-04-20 23:56:00.140 [restartedMain] DEBUG org.hibernate.SQL - alter table if exists borrowing_records add constraint FKeooe7me1x5rxxo214eb6vnclk foreign key (reader_id) references readers
+2026-04-20 23:56:00.143 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-20 23:56:01.494 [restartedMain] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-20 23:56:02.433 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-20 23:56:02.536 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 92e7acf0-9efc-4e6b-8685-5799be04226a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-04-20 23:56:02.811 [restartedMain] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 29 mappings in 'requestMappingHandlerMapping'
+2026-04-20 23:56:03.114 [restartedMain] DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-20 23:56:03.369 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 6 endpoint(s) beneath base path '/actuator'
+2026-04-20 23:56:03.520 [restartedMain] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure EndpointRequestMatcher includes=[*], excludes=[], includeLinks=true with [org.springframework.security.web.session.DisableEncodeUrlFilter@27536375, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@675b110d, org.springframework.security.web.context.SecurityContextHolderFilter@114859d4, org.springframework.security.web.header.HeaderWriterFilter@6dfc8b38, org.springframework.web.filter.CorsFilter@39037bfc, org.springframework.security.web.csrf.CsrfFilter@488f5b31, org.springframework.security.web.authentication.logout.LogoutFilter@2def9e32, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@53f1420b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@40d97cc, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1ef7c399, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@739e57d4, org.springframework.security.web.access.ExceptionTranslationFilter@6283a596, org.springframework.security.web.access.intercept.AuthorizationFilter@6f7d2244]
+2026-04-20 23:56:03.747 [restartedMain] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-04-20 23:56:03.822 [restartedMain] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 1 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-04-20 23:56:03.876 [restartedMain] WARN  o.s.b.a.t.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2026-04-20 23:56:04.239 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-04-20 23:56:04.296 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-20 23:56:04.314 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2026-04-20 23:56:04.333 [restartedMain] INFO  c.l.l.LibraryManagementSystemApplication - Started LibraryManagementSystemApplication in 10.285 seconds (process running for 10.822)
+2026-04-20 23:56:04.349 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: BookLoansService.getActiveReadersCount() с параметрами: []
+2026-04-20 23:56:04.428 [scheduling-1] DEBUG org.hibernate.SQL - select bl1_0.id,bl1_0.book_id,bl1_0.borrow_date,bl1_0.due_date,bl1_0.reader_id,bl1_0.return_date from borrowing_records bl1_0 where bl1_0.return_date is null and bl1_0.due_date<?
+2026-04-20 23:56:04.439 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод BookLoansService.getActiveReadersCount() выполнен успешно. Результат: 0
+2026-04-20 23:56:04.441 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: LibraryMetricsService.updateActiveReaders(..) с параметрами: [0]
+2026-04-20 23:56:04.442 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод LibraryMetricsService.updateActiveReaders(..) выполнен успешно. Результат: void
+2026-04-20 23:56:04.442 [scheduling-1] DEBUG c.l.l.scheduler.MetricsScheduler - Updated active readers count: 0
+2026-04-20 23:56:16.996 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-20 23:56:16.996 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-20 23:56:16.996 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-04-20 23:56:16.997 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-04-20 23:56:16.997 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2026-04-20 23:56:16.997 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@11986fe2
+2026-04-20 23:56:16.998 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@453628c9
+2026-04-20 23:56:16.998 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-04-20 23:56:16.998 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-20 23:56:17.024 [http-nio-8080-exec-1] INFO  c.l.l.filter.HttpLoggingFilter - → HTTP GET /api/stats
+2026-04-20 23:56:17.025 [http-nio-8080-exec-1] DEBUG c.l.l.filter.HttpLoggingFilter -   Headers: user-agent=PostmanRuntime/7.51.1, accept=*/*, postman-token=***MASKED***, host=localhost:8080, accept-encoding=gzip, deflate, br, connection=keep-alive
+2026-04-20 23:56:17.028 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/stats", parameters={}
+2026-04-20 23:56:17.031 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.library.library_management_system.controller.StatisticsController#getStats()
+2026-04-20 23:56:17.039 [http-nio-8080-exec-1] INFO  c.l.l.aspect.LoggingAspect - HTTP запрос: StatisticsController.getStats() с параметрами: []
+2026-04-20 23:56:17.040 [http-nio-8080-exec-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: StatisticsService.getStats() с параметрами: []
+2026-04-20 23:56:17.053 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - select count(*) from books b1_0
+2026-04-20 23:56:17.059 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - select count(*) from readers r1_0
+2026-04-20 23:56:17.061 [http-nio-8080-exec-1] DEBUG org.hibernate.SQL - select count(bl1_0.id) from borrowing_records bl1_0 where bl1_0.return_date is null
+2026-04-20 23:56:17.064 [http-nio-8080-exec-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод StatisticsService.getStats() выполнен успешно. Результат: com.library.library_management_system.dto.LibraryStatsDto@2d38ceeb
+2026-04-20 23:56:17.095 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/octet-stream', given [*/*] and supported [*/*]
+2026-04-20 23:56:17.098 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.library.library_management_system.exception.GlobalExceptionHandler#handleException(Exception, WebRequest)
+2026-04-20 23:56:17.119 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/problem+json', given [*/*] and supported [application/problem+json]
+2026-04-20 23:56:17.123 [http-nio-8080-exec-1] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ProblemDetail[type='about:blank', title='Not Acceptable', status=406, detail='Acceptable representat (truncated)...]
+2026-04-20 23:56:17.135 [http-nio-8080-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpMediaTypeNotAcceptableException: No acceptable representation]
+2026-04-20 23:56:17.135 [http-nio-8080-exec-1] DEBUG o.s.web.servlet.DispatcherServlet - Completed 406 NOT_ACCEPTABLE
+2026-04-20 23:56:17.136 [http-nio-8080-exec-1] WARN  c.l.l.filter.HttpLoggingFilter - ← HTTP GET /api/stats | Status: 406 | Duration: 112ms
+2026-04-20 23:56:17.138 [http-nio-8080-exec-1] DEBUG c.l.l.filter.HttpLoggingFilter -   Response Body: {"type":"about:blank","title":"Not Acceptable","status":406,"detail":"Acceptable representations: [application/json, application/*+json].","instance":"/api/stats"}
+2026-04-20 23:57:04.343 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: BookLoansService.getActiveReadersCount() с параметрами: []
+2026-04-20 23:57:04.345 [scheduling-1] DEBUG org.hibernate.SQL - select bl1_0.id,bl1_0.book_id,bl1_0.borrow_date,bl1_0.due_date,bl1_0.reader_id,bl1_0.return_date from borrowing_records bl1_0 where bl1_0.return_date is null and bl1_0.due_date<?
+2026-04-20 23:57:04.346 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод BookLoansService.getActiveReadersCount() выполнен успешно. Результат: 0
+2026-04-20 23:57:04.346 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: LibraryMetricsService.updateActiveReaders(..) с параметрами: [0]
+2026-04-20 23:57:04.346 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод LibraryMetricsService.updateActiveReaders(..) выполнен успешно. Результат: void
+2026-04-20 23:57:04.346 [scheduling-1] DEBUG c.l.l.scheduler.MetricsScheduler - Updated active readers count: 0
+2026-04-20 23:57:55.284 [http-nio-8080-exec-5] INFO  c.l.l.filter.HttpLoggingFilter - → HTTP GET /api/stats
+2026-04-20 23:57:55.284 [http-nio-8080-exec-5] DEBUG c.l.l.filter.HttpLoggingFilter -   Headers: accept=application/json, user-agent=PostmanRuntime/7.51.1, postman-token=***MASKED***, host=localhost:8080, accept-encoding=gzip, deflate, br, connection=keep-alive
+2026-04-20 23:57:55.284 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - GET "/api/stats", parameters={}
+2026-04-20 23:57:55.285 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - Mapped to com.library.library_management_system.controller.StatisticsController#getStats()
+2026-04-20 23:57:55.285 [http-nio-8080-exec-5] INFO  c.l.l.aspect.LoggingAspect - HTTP запрос: StatisticsController.getStats() с параметрами: []
+2026-04-20 23:57:55.285 [http-nio-8080-exec-5] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: StatisticsService.getStats() с параметрами: []
+2026-04-20 23:57:55.286 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - select count(*) from books b1_0
+2026-04-20 23:57:55.287 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - select count(*) from readers r1_0
+2026-04-20 23:57:55.288 [http-nio-8080-exec-5] DEBUG org.hibernate.SQL - select count(bl1_0.id) from borrowing_records bl1_0 where bl1_0.return_date is null
+2026-04-20 23:57:55.289 [http-nio-8080-exec-5] DEBUG c.l.l.aspect.LoggingAspect - ← Метод StatisticsService.getStats() выполнен успешно. Результат: com.library.library_management_system.dto.LibraryStatsDto@3ed641e6
+2026-04-20 23:57:55.289 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/json', given [application/json] and supported [*/*]
+2026-04-20 23:57:55.290 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.library.library_management_system.exception.GlobalExceptionHandler#handleException(Exception, WebRequest)
+2026-04-20 23:57:55.290 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Using 'application/problem+json', given [application/json] and supported [application/problem+json]
+2026-04-20 23:57:55.290 [http-nio-8080-exec-5] DEBUG o.s.w.s.m.m.a.HttpEntityMethodProcessor - Writing [ProblemDetail[type='about:blank', title='Not Acceptable', status=406, detail='Acceptable representat (truncated)...]
+2026-04-20 23:57:55.290 [http-nio-8080-exec-5] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.HttpMediaTypeNotAcceptableException: No acceptable representation]
+2026-04-20 23:57:55.291 [http-nio-8080-exec-5] DEBUG o.s.web.servlet.DispatcherServlet - Completed 406 NOT_ACCEPTABLE
+2026-04-20 23:57:55.291 [http-nio-8080-exec-5] WARN  c.l.l.filter.HttpLoggingFilter - ← HTTP GET /api/stats | Status: 406 | Duration: 7ms
+2026-04-20 23:57:55.291 [http-nio-8080-exec-5] DEBUG c.l.l.filter.HttpLoggingFilter -   Response Body: {"type":"about:blank","title":"Not Acceptable","status":406,"detail":"Acceptable representations: [application/json, application/*+json].","instance":"/api/stats"}
+2026-04-20 23:58:04.344 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: BookLoansService.getActiveReadersCount() с параметрами: []
+2026-04-20 23:58:04.346 [scheduling-1] DEBUG org.hibernate.SQL - select bl1_0.id,bl1_0.book_id,bl1_0.borrow_date,bl1_0.due_date,bl1_0.reader_id,bl1_0.return_date from borrowing_records bl1_0 where bl1_0.return_date is null and bl1_0.due_date<?
+2026-04-20 23:58:04.347 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод BookLoansService.getActiveReadersCount() выполнен успешно. Результат: 0
+2026-04-20 23:58:04.347 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: LibraryMetricsService.updateActiveReaders(..) с параметрами: [0]
+2026-04-20 23:58:04.347 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод LibraryMetricsService.updateActiveReaders(..) выполнен успешно. Результат: void
+2026-04-20 23:58:04.347 [scheduling-1] DEBUG c.l.l.scheduler.MetricsScheduler - Updated active readers count: 0
+2026-04-20 23:59:04.333 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: BookLoansService.getActiveReadersCount() с параметрами: []
+2026-04-20 23:59:04.335 [scheduling-1] DEBUG org.hibernate.SQL - select bl1_0.id,bl1_0.book_id,bl1_0.borrow_date,bl1_0.due_date,bl1_0.reader_id,bl1_0.return_date from borrowing_records bl1_0 where bl1_0.return_date is null and bl1_0.due_date<?
+2026-04-20 23:59:04.335 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод BookLoansService.getActiveReadersCount() выполнен успешно. Результат: 0
+2026-04-20 23:59:04.336 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - → Вызов метода сервиса: LibraryMetricsService.updateActiveReaders(..) с параметрами: [0]
+2026-04-20 23:59:04.336 [scheduling-1] DEBUG c.l.l.aspect.LoggingAspect - ← Метод LibraryMetricsService.updateActiveReaders(..) выполнен успешно. Результат: void
+2026-04-20 23:59:04.336 [scheduling-1] DEBUG c.l.l.scheduler.MetricsScheduler - Updated active readers count: 0

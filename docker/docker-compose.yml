@@ -1,0 +1,91 @@
+version: '3.8'
+
+services:
+  # ========================================
+  # PROMETHEUS - Сбор и хранение метрик
+  # ========================================
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: library-prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      # Монтируем конфигурацию Prometheus
+      - ../monitoring/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
+      # Хранилище данных (опционально, для сохранения метрик между перезапусками)
+      - prometheus-data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--web.console.libraries=/etc/prometheus/console_libraries'
+      - '--web.console.templates=/etc/prometheus/consoles'
+      - '--storage.tsdb.retention.time=30d'  # Хранить метрики 30 дней
+      - '--web.enable-lifecycle'
+    networks:
+      - monitoring
+    restart: unless-stopped
+
+  # ========================================
+  # GRAFANA - Визуализация метрик
+  # ========================================
+  grafana:
+    image: grafana/grafana:latest
+    container_name: library-grafana
+    ports:
+      - "3000:3000"
+    environment:
+      # Настройки по умолчанию
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_USERS_ALLOW_SIGN_UP=false
+      # Автоматическая настройка источников данных
+      - GF_PATHS_PROVISIONING=/etc/grafana/provisioning
+    volumes:
+      # Источники данных (datasources)
+      - ../monitoring/grafana/datasources:/etc/grafana/provisioning/datasources
+      # Дашборды
+      - ../monitoring/grafana/dashboards:/etc/grafana/provisioning/dashboards
+      # Хранилище данных Grafana
+      - grafana-data:/var/lib/grafana
+    networks:
+      - monitoring
+    depends_on:
+      - prometheus
+    restart: unless-stopped
+
+  # ========================================
+  # POSTGRESQL - База данных (опционально)
+  # Если хотите использовать PostgreSQL вместо H2
+  # ========================================
+  # postgres:
+  #   image: postgres:15-alpine
+  #   container_name: library-postgres
+  #   ports:
+  #     - "5432:5432"
+  #   environment:
+  #     POSTGRES_DB: library_db
+  #     POSTGRES_USER: postgres
+  #     POSTGRES_PASSWORD: postgres
+  #   volumes:
+  #     - postgres-data:/var/lib/postgresql/data
+  #   networks:
+  #     - monitoring
+  #   restart: unless-stopped
+
+# ========================================
+# VOLUMES - Постоянное хранилище данных
+# ========================================
+volumes:
+  prometheus-data:
+    driver: local
+  grafana-data:
+    driver: local
+  # postgres-data:
+  #   driver: local
+
+# ========================================
+# NETWORKS - Сеть для коммуникации контейнеров
+# ========================================
+networks:
+  monitoring:
+    driver: bridge

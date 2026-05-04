@@ -1,0 +1,1 @@
+{"@timestamp":"2026-04-23T00:20:41.3116479+05:00","@version":"1","message":"SERVICE | Method: BookLoansService.getActiveReadersCount() | Duration: 114ms","logger_name":"PERFORMANCE","thread_name":"scheduling-1","level":"INFO","level_value":20000}

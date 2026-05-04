@@ -1,0 +1,21 @@
+# ========================================
+# GRAFANA DASHBOARD PROVISIONING
+# Автоматическая загрузка дашбордов при старте Grafana
+# ========================================
+
+apiVersion: 1
+
+providers:
+  # Провайдер для локальных файлов с дашбордами
+  - name: 'Library Management System Dashboards'
+    orgId: 1
+    folder: 'Library'
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 10
+    allowUiUpdates: true
+    options:
+      # Путь к директории с JSON файлами дашбордов
+      path: /etc/grafana/provisioning/dashboards
+      # Автоматически складывать дашборды в папку
+      foldersFromFilesStructure: true
